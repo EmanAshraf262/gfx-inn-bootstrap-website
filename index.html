@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GFX INN</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+
+
+   <style>
+  /* ===== Navbar responsive: mobile aur tablet ===== */
+  @media (max-width: 1023.98px) {
+    body { overflow-x: hidden; }  /* page left-right na hile */
+
+    .navbar > .container-fluid {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center;
+      gap: .6rem .75rem;
+      box-sizing: border-box;
+      max-width: 100%;
+      min-width: 0;
+    }
+    .navbar > .container-fluid > .navbar-brand   { order: 1; margin: 0 auto 0 0; flex: 0 0 auto; }
+    .navbar > .container-fluid > #navbarNav      { order: 2; }
+    .navbar > .container-fluid > div             { order: 3; display: flex; gap: .5rem; flex: 0 0 auto; }
+    .navbar > .container-fluid > .navbar-toggler { order: 4; margin: 0; flex: 0 0 auto; }
+    .navbar > .container-fluid > form            { order: 5; flex: 1 1 100%; min-width: 0; margin: 0; }
+    .navbar > .container-fluid > form .form-control { flex: 1 1 auto; min-width: 0; }
+  }
+
+  /* Tablet (576px - 1023px): menu jagah ke hisaab se shrink ho */
+  @media (min-width: 576px) and (max-width: 1023.98px) {
+    .navbar > .container-fluid > .navbar-brand { margin: 0; }
+    .navbar > .container-fluid > #navbarNav    { flex: 1 1 0; min-width: 0; }
+    .navbar > .container-fluid > #navbarNav .navbar-nav { flex-wrap: wrap; }
+  }
+
+  /* Mobile (575px tak): Login aur Sign up buttons hide */
+  @media (max-width: 575.98px) {
+    .navbar > .container-fluid > div { display: none !important; }
+  }
+
+   /* Mobile: page left-right na hile */
+  @media (max-width: 575.98px) {
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+  }
+
+    /* Mobile: dark box ke buttons ki width 80% */
+  @media (max-width: 575.98px) {
+    .d-grid > button {
+      width: 75% !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+  }
+</style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar sm:navbar-expand bg-1 fg-2" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">GFX INN</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about us.html">About us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blogs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="contact us.html">Contact us</a>
+            </li>
+          </ul>
+        </div>
+
+      </dialog>
+      <form class="d-flex" role="search">
+        <input class="form-control me-1" type="search" placeholder="Search" aria-label="Search" />
+        <button class="btn-outline theme-info mx-2" type="submit">Search</button>
+      </form>
+      <div>
+
+        <button class="btn-solid btn-styled theme-info" data-bs-toggle="dialog"
+          data-bs-target="#loginBackdropDialog">Login</button>
+        <button class="btn-solid btn-styled theme-info" data-bs-toggle="dialog"
+          data-bs-target="#SignupBackdropDialog">Sign up</button>
+      </div>
+    </div>
+
+
+  </nav>
+  <!-- FORMS -->
+  <dialog class="dialog" id="loginBackdropDialog">
+    <div class="dialog-header">
+      <h1 class="dialog-title">Login to GFX inn</h1>
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+    </div>
+    <div class="dialog-body">
+      <!-- login form -->
+      <form>
+        <div class="row mb-3">
+
+          <label for="inputEmail3" class="sm:col-2 col-form-label">Username</label>
+          <div class="sm:col-10">
+            <input type="email" class="form-control" id="inputEmail3">
+          </div>
+        </div>
+        <div class="row mb-3">
+          <label for="inputPassword3" class="sm:col-2 col-form-label">Password</label>
+          <div class="sm:col-10">
+            <input type="password" class="form-control" id="inputPassword3">
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="dialog-footer">
+      <button type="submit" class="btn-solid theme-primary">Sign in</button>
+      <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
+    </div>
+  </dialog>
+
+
+  <!-- Sign up -->
+
+
+
+
+
+  <dialog class="dialog" id="SignupBackdropDialog">
+    <div class="dialog-header">
+      <h1 class="dialog-title">Signup to GFX inn</h1>
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+    </div>
+    <div class="dialog-body">
+      <!-- login form -->
+      <h3>Register to GFX inn</h3>
+      <form>
+
+        <div class="mb-3">
+          <label for="formGroupExampleInput" class="form-label">Your Full Name</label>
+          <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Enter Your Full Name">
+        </div>
+        <div class="mb-3">
+          <label for="formGroupExampleInput2" class="form-label">Phone No.</label>
+          <input type="tel" class="form-control" id="formGroupExampleInput2" placeholder="Enter Your Phone Number">
+        </div>
+
+        <div class="form-field">
+          <label for="exampleFormControlSelect2" class="form-label">Your City</label>
+          <select class="form-control" id="exampleFormControlSelect2">
+
+            <option>Select your City</option>
+            <option value="1">Lahore</option>
+            <option value="2">Karachi</option>
+            <option value="3">Islamabad</option>
+            <option value="4">Quetta</option>
+            <option value="5">Peshawar</option>
+          </select>
+          <br>
+        </div>
+
+        <div class="row mb-3">
+          <label for="inputEmail3" class="sm:col-2 col-form-label">Username</label>
+          <div class="sm:col-10">
+            <input type="email" class="form-control" id="inputEmail3">
+          </div>
+        </div>
+        <div class="row mb-3">
+          <label for="inputPassword3" class="sm:col-2 col-form-label">Password</label>
+          <div class="sm:col-10">
+            <input type="password" class="form-control" id="inputPassword3">
+
+
+
+
+          </div>
+        </div>
+
+      </form>
+    </div>
+    <div class="dialog-footer">
+      <button type="submit" class="btn-solid theme-primary">Signup</button>
+      <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
+    </div>
+  </dialog>
+
+  <!-- Coursel -->
+ <div id="myCarousel" class="carousel carousel-fade"
+     data-bs-autoplay="true" data-bs-interval="3000">
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active" data-bs-interval="2000">
+            <img src="assests/ai-banner.png" class="d-block w-100" alt="Image 1">
+
+ <div class="d-none md:d-block"
+         style="position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: white; z-index: 2;">
+        <h6>Artificial Intelligence</h6>
+        
+    </div>
+
+
+
+
+
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+            <img src="assests/digital-marketing-banner.png" class="d-block w-100" alt="Image 2">
+
+
+ <div class="d-none md:d-block"
+         style="position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: white; z-index: 2;">
+        <h6>Digital Marketing</h6>
+        
+    </div>
+
+
+
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+            <img src="assests/api-banner.png" class="d-block w-100" alt="Image 3">
+
+
+            
+ <div class="d-none md:d-block"
+         style="position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color:#000080; z-index: 2;">
+        <h6>API Integration</h6>
+        
+    </div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- blogs -->
+
+<div class="container my-11">
+
+
+  <div class="row mb-2">
+
+    <div class="md:col-6">
+
+        <div class="row g-0 border rounded overflow-hidden md:flex-row mb-4 shadow-sm h-md-250 position-relative">
+
+            <div class="col p-4 d-flex flex-column position-static">
+
+                <strong class="d-inline-block mb-2 fg-emphasis-primary"> AI World</strong>
+
+                <h3 class="mb-0">Artificial Intelligence</h3>
+
+                <div class="mb-1 fg-body-secondary">Nov 15,2026</div>
+
+                <p class="card-text mb-auto">
+                    Artificial Intelligence (AI) enables machines to learn, think, and perform tasks intelligently like humans.
+                </p>
+
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                    Continue reading
+                    <!-- <svg class="bi" aria-hidden="true">
+                        <use xlink:href="#chevron-right"></use>
+                    </svg> -->
+                </a>
+
+            </div>
+
+            <div class="col-auto d-none lg:d-block">
+              <img src="assests/ai-robot-200x250.png" alt="">
+
+                <!-- <svg aria-label="Placeholder: Thumbnail"
+                     class="bd-placeholder-img"
+                     height="250"
+                     preserveAspectRatio="xMidYMid slice"
+                     role="img"
+                     width="200"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#55595c"></rect>
+                    <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+
+                </svg> -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="md:col-6">
+
+        <div class="row g-0 border rounded overflow-hidden md:flex-row mb-4 shadow-sm h-md-250 position-relative">
+
+            <div class="col p-4 d-flex flex-column position-static">
+
+                <strong class="d-inline-block mb-2 fg-emphasis-success"> App Design</strong>
+
+                <h3 class="mb-0">Flutter</h3>
+
+                <div class="mb-1 fg-body-secondary">Nov 15,2026</div>
+
+                <p class="mb-auto">
+                    Flutter is an open-source UI framework by Google used to build beautiful, fast, and cross-platform mobile, web, and desktop applications.
+                </p>
+
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                    Continue reading
+                    <svg class="bi" aria-hidden="true">
+                        <use xlink:href="#chevron-right"></use>
+                    </svg>
+                </a>
+
+            </div>
+
+            <div class="col-auto d-none lg:d-block">
+              <img src="assests/flutter-blog-200x250.png" alt="">
+
+                <!-- <svg aria-label="Placeholder: Thumbnail"
+                     class="bd-placeholder-img"
+                     height="250"
+                     preserveAspectRatio="xMidYMid slice"
+                     role="img"
+                     width="200"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#55595c"></rect>
+                    <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+
+                </svg> -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+<!-- blog 2 -->
+
+<div class="container my-7">
+
+
+  <div class="row mb-2">
+
+    <div class="md:col-6">
+
+        <div class="row g-0 border rounded overflow-hidden md:flex-row mb-4 shadow-sm h-md-250 position-relative">
+
+            <div class="col p-4 d-flex flex-column position-static">
+
+                <strong class="d-inline-block mb-2 fg-emphasis-primary"> Learn</strong>
+
+                <h3 class="mb-0">Video Editing</h3>
+
+                <div class="mb-1 fg-body-secondary">Nov 15,2026</div>
+
+                <p class="card-text mb-auto">
+                    Video editing transforms raw footage into engaging videos through creative cuts, effects, transitions, and storytelling.
+                </p>
+
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                    Continue reading
+                    <!-- <svg class="bi" aria-hidden="true">
+                        <use xlink:href="#chevron-right"></use>
+                    </svg> -->
+                </a>
+
+            </div>
+
+            <div class="col-auto d-none lg:d-block">
+              <img src="assests/video-editing-200x250.png" alt="">
+
+                <!-- <svg aria-label="Placeholder: Thumbnail"
+                     class="bd-placeholder-img"
+                     height="250"
+                     preserveAspectRatio="xMidYMid slice"
+                     role="img"
+                     width="200"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#55595c"></rect>
+                    <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+
+                </svg> -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="md:col-6">
+
+        <div class="row g-0 border rounded overflow-hidden md:flex-row mb-4 shadow-sm h-md-250 position-relative">
+
+            <div class="col p-4 d-flex flex-column position-static">
+
+                <strong class="d-inline-block mb-2 fg-emphasis-success">Social Media</strong>
+
+                <h3 class="mb-0">Digital Marketing</h3>
+
+                <div class="mb-1 fg-body-secondary">Nov 15,2026</div>
+
+                <p class="mb-auto">
+                  Digital marketing promotes businesses, products, and services online to reach the right audience and grow their brand.
+                </p>
+
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                    Continue reading
+                    <svg class="bi" aria-hidden="true">
+                        <use xlink:href="#chevron-right"></use>
+                    </svg>
+                </a>
+
+            </div>
+
+            <div class="col-auto d-none lg:d-block">
+              <img src="assests/digital-marketing-200x250.png" alt="">
+
+                <!-- <svg aria-label="Placeholder: Thumbnail"
+                     class="bd-placeholder-img"
+                     height="250"
+                     preserveAspectRatio="xMidYMid slice"
+                     role="img"
+                     width="200"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#55595c"></rect>
+                    <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+
+                </svg> -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+<!-- body o home page  -->
+ <div class="container">
+  
+
+  <div class="container py-4">
+
+    <header class="pb-3 mb-4 border-bottom border-top">
+
+        <a href="/" class="d-flex align-items-center fg-emphasis text-decoration-none">
+
+            <!-- <svg xmlns="http://www.w3.org/2000/svg" width="40" height="32"
+                 class="me-2" viewBox="0 0 118 94" role="img">
+
+                <title>Bootstrap</title>
+
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z"
+                fill="currentColor"></path>
+
+            </svg> -->
+
+            <span class="fs-4">Top Trends</span>
+
+        </a>
+
+    </header>
+
+
+    <div class="p-5 mb-4 bg-1 rounded-3">
+
+        <div class="container-fluid py-5">
+
+            <h1 class="fs-4xl fw-bold">Freelancing Skills</h1>
+
+            <p class="md:col-8 fs-4">
+               Freelancing gives you the freedom to work on your own terms, choose your clients, and turn your skills into a global career. With the right skills and consistency, you can build a successful income from anywhere in the world.
+            </p>
+
+            <button class="btn theme-primary btn-lg" type="button">
+                Read more
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="row md:align-items-stretch">
+
+        <div class="md:col-6">
+
+            <div class="h-100 p-5 bg-black fg-white rounded-3">
+
+                <h2>Artificial Intelligence</h2>
+
+                <p>
+                   Artificial Intelligence is not here to replace human creativity, it is here to amplify it and turn bold ideas into reality.AI doesn’t replace human creativity, it multiplies it.The future belongs to AI learners.
+                </p>
+
+                <button class="btn btn-outline theme-secondary  " type="button" >
+                    Get Registered
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="md:col-6">
+
+            <div class="h-100 p-5 bg-1 border rounded-3">
+
+                <h2>High Income Skills</h2>
+
+                <p>
+                   High-income skills open the door to better opportunities and financial freedom. Master in-demand skills like AI, web development, digital marketing, and video editing, stay consistent, and keep learning, because the right skills can turn your time and effort into a stable income.
+                </p>
+
+                <button class="btn btn-outline theme-secondary" type="button">
+                    Get Idea
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer class="pt-3 mt-4 fg-body-secondary border-top">
+        © 2026
+    </footer>
+
+</div>
+ </div>
+
+ <!-- Registration Form -->
+  
+<div class="container">
+  <div class="row align-items-center lg:g-12 py-12">
+    <div class="lg:col-7 text-center lg:text-start">
+      <h1 class="fs-5xl fw-bold lh-1 mb-5">Get Registered with us sign-up form</h1>
+      <p class="lg:col-10 fs-xl">Create your account in seconds with this clean and simple sign-up form. Enter your email and password, tick Remember me if you like, then click Sign up to get started right away.</p>
+    </div>
+    <div class="md:col-10 mx-auto lg:col-5">
+      <form class="p-7 md:p-12 border rounded-5 bg-1">
+        <div class="form-floating mb-5">
+          <label for="floatingInput">Email address</label>
+          <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+        </div>
+        <div class="form-floating mb-5">
+          <label for="floatingPassword">Password</label>
+          <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+        </div>
+        <div class="form-field mb-5">
+          <input type="checkbox" class="check" id="checkDefault" value="remember-me">
+          <label for="checkDefault">Remember me</label>
+        </div>
+        <button class="btn-solid theme-primary btn-lg w-100" type="submit">Sign up</button>
+        <hr class="my-7">
+        <small class="fg-secondary">By clicking Sign up, you agree to the terms of use.</small>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- DARK BOX -->
+ 
+
+  <div class="px-7 py-7 text-center" style="background-color: #212529;">
+  <div class="py-7">
+    <h1 class="fw-bold fg-white" style="font-size: 2rem;">Learn Freelancing Skills
+</h1>
+    <div class="lg:col-6 mx-auto">
+      <p class="mb-7" style="color: #6c757d;">Learn in-demand freelancing skills step by step, from web development and digital marketing to video editing and client communication, and build a career that lets you work from anywhere and earn globally.</p>
+      <div class="d-grid gap-3 sm:d-flex sm:justify-content-center">
+        <button type="button" class="btn-outline theme-info px-7 sm:me-5 fw-bold">Get Registered</button>
+        <button type="button" class="btn-outline theme-secondary px-7">Read More</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- footer -->
+ 
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-5 my-7 border-top  bg-subtle-inverse p-5">
+    <div class="md:col-4 d-flex align-items-center">
+      <a href="/" class="mb-5 me-3 md:mb-0 fg-secondary text-decoration-none lh-1" aria-label="Bootstrap">
+        <!-- <svg class="bi" width="30" height="24" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> -->
+        <i class="fa-solid fa-gear  "></i>
+      </a>
+      <span class="mb-5 md:mb-0 fg-secondary">© Copyright GFXinn.com 2026</span>
+    </div>
+
+    <ul class="nav md:col-4 justify-content-end list-unstyled d-flex">
+      <li class="ms-5"><a class="fg-secondary" href="#" aria-label="Instagram"><a href="#" class="fg-secondary" aria-label="Instagram "><i class="fa-brands fa-instagram fa-xl"></i></a></li>
+      <li class="ms-5"><a class="fg-secondary" href="#" aria-label="Facebook"> <a href="#" class="fg-secondary" aria-label="Facebook"><i class="fa-brands fa-facebook-f  fa-xl"></i></a></li>
+    </ul>
+  </footer>
+
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

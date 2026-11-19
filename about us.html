@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <style>
+  /* ===== Navbar responsive: mobile aur tablet ===== */
+  @media (max-width: 1023.98px) {
+    body { overflow-x: hidden; }  /* page left-right na hile */
+
+    .navbar > .container-fluid {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center;
+      gap: .6rem .75rem;
+      box-sizing: border-box;
+      max-width: 100%;
+      min-width: 0;
+    }
+    .navbar > .container-fluid > .navbar-brand   { order: 1; margin: 0 auto 0 0; flex: 0 0 auto; }
+    .navbar > .container-fluid > #navbarNav      { order: 2; }
+    .navbar > .container-fluid > div             { order: 3; display: flex; gap: .5rem; flex: 0 0 auto; }
+    .navbar > .container-fluid > .navbar-toggler { order: 4; margin: 0; flex: 0 0 auto; }
+    .navbar > .container-fluid > form            { order: 5; flex: 1 1 100%; min-width: 0; margin: 0; }
+    .navbar > .container-fluid > form .form-control { flex: 1 1 auto; min-width: 0; }
+  }
+
+  /* Tablet (576px - 1023px): menu jagah ke hisaab se shrink ho */
+  @media (min-width: 576px) and (max-width: 1023.98px) {
+    .navbar > .container-fluid > .navbar-brand { margin: 0; }
+    .navbar > .container-fluid > #navbarNav    { flex: 1 1 0; min-width: 0; }
+    .navbar > .container-fluid > #navbarNav .navbar-nav { flex-wrap: wrap; }
+  }
+
+  /* Mobile (575px tak): Login aur Sign up buttons hide */
+  @media (max-width: 575.98px) {
+    .navbar > .container-fluid > div { display: none !important; }
+  }
+
+
+
+
+
+
+    /* Mobile: buttons ki width 7% kam */
+  @media (max-width: 575.98px) {
+    .d-grid > button,
+    .d-grid > a,
+    button.btn-lg,
+    a.btn-lg {
+      width:80% !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+     /* Mobile: page left-right na hile */
+  @media (max-width: 575.98px) {
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+  }
+
+    /* Mobile: 3 portions ki image, heading aur text beech ma */
+  @media (max-width: 575.98px) {
+    .row > [class*="col-"] { margin-left: auto; margin-right: auto; }
+    .row img { display: block; margin-left: auto; margin-right: auto; }
+    .row h1, .row p { text-align: center; }
+  }
+  }
+</style>
+  </head>
+  <body>
+      <!-- NAVBAR -->
+     <nav class="navbar sm:navbar-expand bg-1 fg-2" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">GFX INN</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link  active" href="about us.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Blogs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link "  href="contact us.html">Contact us</a>
+          </li>
+        </ul>
+      </div>
+
+    </dialog>
+     <form class="d-flex" role="search">
+      <input class="form-control me-1" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn-outline theme-info mx-2" type="submit">Search</button>
+    </form>
+     <div>
+        
+    <button class="btn-solid btn-styled theme-info"  data-bs-toggle="dialog" data-bs-target="#loginBackdropDialog" >Login</button>
+    <button class="btn-solid btn-styled theme-info"   data-bs-toggle="dialog" data-bs-target="#SignupBackdropDialog" >Sign up</button>
+  </div>
+  </div>
+
+ 
+</nav>
+<img   src="assests/ab.jpg" class="img-fluid" alt="">
+    <!-- <h1>About us</h1> -->
+    <!-- hero section 1 -->
+    <div class="container">
+
+
+      <div class="row lg:flex-row-reverse align-items-center g-12 py-12">
+  <div class="col-10 sm:col-8 lg:col-6">
+    <img src="assests/about1.png" class="d-block shadow p-2 lg:mx-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy">
+  </div>
+  <div class="lg:col-6">
+    <h1 class="fs-5xl fw-bold lh-1 mb-5">Digital Marketing services</h1>
+    <p class="fs-lg">Grow your business with our digital marketing services, including social media management, SEO, content creation, and paid advertising, designed to attract more customers online, build strong brand awareness, and deliver measurable results.Boost Your Online Presence.</p>
+    <div class="d-grid gap-3 md:d-flex md:justify-content-start">
+      <button type="button" class="btn-solid theme-primary btn-lg px-7 md:me-3">Start Marketing</button>
+      <button type="button" class="btn-outline theme-secondary btn-lg px-7">Read More</button>
+    </div>
+  </div>
+</div>
+    </div>
+    <!-- hero secion 2 -->
+      <div class="container">
+        <hr>
+
+
+      <div class="row lg:flex-row-reverse align-items-center g-12 py-12">
+  <div class="col-10 sm:col-8 lg:col-6  md:order-2">
+    <img src="assests/about 2.png" class="d-block shadow p-2 lg:mx-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy">
+  </div>
+  <div class="lg:col-6">
+    <h1 class="fs-5xl fw-bold lh-1 mb-5">Content Writing And Blogging Services</h1>
+    <p class="fs-lg">Engage your audience with our content writing and blogging services, offering SEO-friendly articles, website copy, and creative blog posts that build trust, improve search rankings, and turn casual readers into loyal customers.</p>
+    <div class="d-grid gap-3 md:d-flex md:justify-content-start">
+      <button type="button" class="btn-solid theme-primary btn-lg px-7 md:me-3">View Blog Samples</button>
+      <button type="button" class="btn-outline theme-secondary btn-lg px-7">Read More</button>
+    </div>
+  </div>
+</div>
+    </div>
+    <!-- section 3 -->
+      <div class="container">
+        <hr>
+
+
+      <div class="row lg:flex-row-reverse align-items-center g-12 py-12">
+  <div class="col-10 sm:col-8 lg:col-6">
+    <img src="assests/about3.png" class="d-block shadow p-2 lg:mx-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy">
+  </div>
+  <div class="lg:col-6">
+    <h1 class="fs-5xl fw-bold lh-1 mb-5">Graphic Designing Services</h1>
+    <p class="fs-lg">Make your brand stand out with our graphic designing services, including logo design, social media posts, banners, and brochures, created with creativity and care to give your business a professional, memorable identity.</p>
+    <div class="d-grid gap-3 md:d-flex md:justify-content-start">
+      <button type="button" class="btn-solid theme-primary btn-lg px-7 md:me-3">Get a Design</button>
+      <button type="button" class="btn-outline theme-secondary btn-lg px-7">Read More</button>
+    </div>
+  </div>
+</div>
+    </div>
+
+
+    <!-- footer -->
+ 
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-5 my-7 border-top  bg-subtle-inverse p-5">
+    <div class="md:col-4 d-flex align-items-center">
+      <a href="/" class="mb-5 me-3 md:mb-0 fg-secondary text-decoration-none lh-1" aria-label="Bootstrap">
+        <!-- <svg class="bi" width="30" height="24" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> -->
+        <i class="fa-solid fa-gear  "></i>
+      </a>
+      <span class="mb-5 md:mb-0 fg-secondary">© Copyright GFXinn.com 2026</span>
+    </div>
+
+    <ul class="nav md:col-4 justify-content-end list-unstyled d-flex">
+      <li class="ms-5"><a class="fg-secondary" href="#" aria-label="Instagram"><a href="#" class="fg-secondary" aria-label="Instagram "><i class="fa-brands fa-instagram fa-xl"></i></a></li>
+      <li class="ms-5"><a class="fg-secondary" href="#" aria-label="Facebook"> <a href="#" class="fg-secondary" aria-label="Facebook"><i class="fa-brands fa-facebook-f  fa-xl"></i></a></li>
+    </ul>
+  </footer>
+
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+  </body>
+</html>
